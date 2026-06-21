@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Investigador 404">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="38%" r="68%">
+      <stop offset="0" stop-color="#3a2835"/>
+      <stop offset="0.56" stop-color="#17101c"/>
+      <stop offset="1" stop-color="#07050a"/>
+    </radialGradient>
+    <linearGradient id="a" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f0ca72"/>
+      <stop offset="1" stop-color="#9e7445"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <circle cx="256" cy="256" r="178" fill="none" stroke="url(#a)" stroke-width="14" opacity="0.9"/>
+  <circle cx="256" cy="256" r="112" fill="none" stroke="#d7a957" stroke-width="4" opacity="0.36"/>
+  <path d="M256 90c44 54 72 111 72 164s-28 96-72 168c-44-72-72-115-72-168s28-110 72-164Z" fill="none" stroke="#f0ca72" stroke-width="10" stroke-linejoin="round" opacity="0.78"/>
+  <path d="M156 270c64-42 136-42 200 0-64 43-136 43-200 0Z" fill="#0b0810" stroke="#d7a957" stroke-width="10"/>
+  <circle cx="256" cy="270" r="35" fill="#d7a957"/>
+  <circle cx="256" cy="270" r="15" fill="#120c16"/>
+  <text x="256" y="438" text-anchor="middle" font-family="Courier New, monospace" font-size="54" font-weight="700" fill="#f3e7d0" letter-spacing="-6">404</text>
+</svg>

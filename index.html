@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#120c16">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'self'; manifest-src 'self'">
+  <meta name="description" content="Investigador 404: Rol Cósmico en Solitario. Aventura retro de investigación, dados, cordura y horror cósmico para un jugador.">
+  <title>Investigador 404 · Rol Cósmico en Solitario</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <meta property="og:title" content="Investigador 404: Rol Cósmico en Solitario">
+  <meta property="og:description" content="Aventura retro de horror cósmico para un jugador, con dados, cordura, pistas y finales múltiples.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/icon-512.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al expediente</a>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-block">
+        <span class="seal" aria-hidden="true">404</span>
+        <div>
+          <p class="eyebrow">Expediente interactivo · 1927</p>
+          <h1>Investigador 404</h1>
+          <p class="subtitle">Rol cósmico en solitario</p>
+        </div>
+      </div>
+      <nav class="top-actions" aria-label="Acciones principales">
+        <button id="soundToggle" class="ghost-btn" type="button" aria-pressed="false" title="Activa o desactiva el ambiente sonoro generado en el navegador">Ambiente: OFF</button>
+        <button id="exportBtn" class="ghost-btn" type="button" title="Descarga tu partida como archivo JSON">Exportar</button>
+        <label class="ghost-btn file-label" for="importFile">Importar<span class="sr-only"> partida JSON</span><input id="importFile" type="file" accept="application/json,.json"></label>
+        <button id="resetBtn" class="danger-btn" type="button" title="Borra la partida local y vuelve a empezar">Nueva partida</button>
+      </nav>
+    </header>
+
+    <main id="main" class="main-grid">
+      <aside class="dossier-panel" aria-label="Ficha del investigador">
+        <section class="card profile-card">
+          <div class="card-title-row">
+            <h2>Dossier</h2>
+            <span id="saveStatus" class="status-pill">Sin guardar</span>
+          </div>
+          <div id="investigatorCard" class="investigator-card"></div>
+        </section>
+
+        <section class="card meters-card">
+          <h2>Estado</h2>
+          <div id="meters"></div>
+        </section>
+
+        <section class="card compact-card">
+          <h2>Inventario</h2>
+          <ul id="inventoryList" class="tag-list"></ul>
+        </section>
+
+        <section class="card compact-card">
+          <h2>Pistas</h2>
+          <ul id="clueList" class="tag-list"></ul>
+        </section>
+      </aside>
+
+      <section class="play-panel" aria-live="polite" aria-atomic="false">
+        <div id="creator" class="creator card hidden"></div>
+
+        <article id="sceneCard" class="scene-card card">
+          <div class="scene-meta">
+            <span id="sceneLocation">Bahía Negra</span>
+            <span id="sceneClock">Noche cerrada</span>
+          </div>
+          <h2 id="sceneTitle">Cargando expediente…</h2>
+          <div id="sceneText" class="scene-text"></div>
+          <div id="choiceList" class="choice-list"></div>
+        </article>
+
+        <section class="card journal-card">
+          <div class="card-title-row">
+            <h2>Diario del caso</h2>
+            <button id="clearLogBtn" class="tiny-btn" type="button">Limpiar tiradas</button>
+          </div>
+          <div class="journal-grid">
+            <div>
+              <h3>Notas</h3>
+              <ol id="journalList" class="journal-list"></ol>
+            </div>
+            <div>
+              <h3>Tiradas</h3>
+              <ol id="rollLog" class="roll-log"></ol>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <aside class="map-panel" aria-label="Mapa del caso">
+        <section class="card map-card">
+          <h2>Mapa de investigación</h2>
+          <div id="caseMap" class="case-map"></div>
+        </section>
+        <section class="card help-card">
+          <h2>Reglas rápidas</h2>
+          <p>El Guardián automático resuelve las tiradas. Cada habilidad se convierte en un objetivo porcentual. Si el d100 cae igual o por debajo, superas la prueba.</p>
+          <p>La cordura no mata de golpe: deforma el texto, desbloquea opciones peligrosas y puede cambiar el final.</p>
+          <p>Todo se guarda en tu navegador. No hay cuentas, servidores ni rastreo.</p>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <template id="meterTemplate">
+    <div class="meter-row">
+      <div class="meter-label"><span class="meter-name"></span><span class="meter-value"></span></div>
+      <div class="meter-track"><span class="meter-fill"></span></div>
+    </div>
+  </template>
+
+  <script src="data/story.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

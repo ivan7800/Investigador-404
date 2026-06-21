@@ -1,0 +1,36 @@
+{
+  "name": "Investigador 404: Rol Cósmico en Solitario",
+  "short_name": "Investigador 404",
+  "description": "Aventura retro de horror cósmico para un jugador, con dados, cordura, diario y finales múltiples.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0810",
+  "theme_color": "#120c16",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "id": "./",
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "lang": "es",
+  "orientation": "any"
+}
